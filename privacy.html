@@ -1,1 +1,26 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>隱私權政策 | COLOR ZONE</title><link rel="icon" href="icon.png"><link rel="stylesheet" href="style.css"></head><body><header><a href="index.html"><img src="icon.png" alt="COLOR ZONE"></a><nav><a href="index.html">首頁</a><a href="privacy.html">隱私權政策</a><a href="support.html">技術支援</a><a href="contact.html">聯絡我們</a></nav><div class="langs"><a lang="zh-Hant" href="privacy.html">繁體中文</a> · <a lang="zh-Hans" href="privacy-zh-Hans.html">简体中文</a> · <a lang="en" href="privacy-en.html">English</a></div></header><main><h1>隱私權政策</h1><section class="panel"><p>本政策為 V1.0 上架前草案，待核對正式版本後生效。</p><p>遊戲不要求另外註冊帳號。遊戲進度、最佳成績、挑戰次數及設定保存在裝置上。</p><p>規劃使用 Apple Game Center 提供全球排行榜，可能處理玩家識別及成績。相關服務由 Apple 提供，適用其隱私權政策。</p><p>V1.0 規劃不含廣告、廣告追蹤及內購。</p><p>客服來信中的電子郵件及問題資訊用於回覆與處理問題。可來信詢問資料存取或刪除。</p><p>本站不主動加入分析或追蹤程式；GitHub Pages 網站代管及 Gmail 郵件服務可能依各自政策處理資料。</p><p>若功能或資料處理方式變更，將更新本政策。</p><p><a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a></p><p><a href="mailto:colorzone.support@gmail.com">colorzone.support@gmail.com</a></p></section></main><footer>© 2026 COLOR ZONE · <a href="mailto:colorzone.support@gmail.com">colorzone.support@gmail.com</a></footer></body></html>
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>隱私權政策 | COLOR ZONE</title><link rel="icon" href="icon.png"><link rel="stylesheet" href="style.css"></head><body><header><a href="index.html"><img src="icon.png" alt="COLOR ZONE"></a><nav><a href="index.html">首頁</a><a href="privacy.html">隱私權政策</a><a href="support.html">技術支援</a><a href="contact.html">聯絡我們</a></nav><div class="langs"><a lang="zh-Hant" href="privacy.html">繁體中文</a> · <a lang="zh-Hans" href="privacy-zh-Hans.html">简体中文</a> · <a lang="en" href="privacy-en.html">English</a></div></header><main><h1>隱私權政策</h1><section class="panel">
+<p>更新日期：2026 年 12 月 15 日</p>
+<p>適用版本：iOS 1.0.0</p>
+<p>客服及隱私聯絡信箱：<a href="mailto:colorzone.support@gmail.com">colorzone.support@gmail.com</a></p>
+<h2>一、適用範圍</h2>
+<p>本政策說明您使用 COLOR ZONE 時，本遊戲如何處理資料。您可以不登入 Game Center 直接遊玩。現行版本未提供獨立的遊戲帳號註冊，沒有廣告、第三方追蹤、第三方分析或當機回報 SDK，也沒有自建的遊戲資料收集伺服器。我們不會要求您提供 Apple 帳號密碼。</p>
+<h2>二、裝置上的進度及設定</h2>
+<p>遊戲在本機保存地圖位置、已通關及解鎖狀態、各關個人最佳分數與達成時間、進行中挑戰的識別，以及免費挑戰餘額、下次恢復時間及最近檢查時間。這些資料用於繼續地圖進度、顯示紀錄、處理挑戰中斷及計算次數恢復。已中斷的挑戰無法續玩。</p>
+<p>遊戲以 UserDefaults 保存語言、背景音樂（BGM）音量、遊戲音效（SFX）音量及震動偏好。初次選擇語言時可參考系統偏好。既有音效開關可用於遷移設定。舊進度成功移至 Keychain 後會移除 UserDefaults 內的舊進度副本。進度及待提交成績使用 Apple Keychain 保存。本遊戲沒有提供完整存檔跨裝置同步。</p>
+<h2>三、Game Center 與全球排行榜</h2>
+<p>遊戲啟動時可要求 Apple Game Center 驗證玩家。您可在系統設定管理 Game Center 登入狀態。使用排行榜需要登入及連線。遊戲使用此遊戲範圍內的玩家識別碼來區分成績，並從 Apple 取得本人及榜上玩家的識別碼、顯示名稱、全球排名、分數及達成時間，以顯示各關排行榜。其他玩家可在全球排行榜看到您的顯示名稱、排名及成績。本遊戲不另行保存其他玩家的排行榜名單。</p>
+<p>若您於挑戰開始時已登入，遊戲可將通過驗證的分數與達成該分數所用時間（精確至毫秒）編碼成一個整數，透過 GameKit 連同對應關卡排行榜識別碼及目前相符的玩家身分提交給 Apple。有效成績可包含未通關或超時的成績。中斷或未通過驗證的挑戰不提交。遊戲也可讀回您在 Apple 的最佳成績，更新本機該帳號的紀錄。</p>
+<p>本機依 Game Center 玩家識別碼及排行榜區分已登入玩家的最佳成績與待提交成績。只有目前帳號符合時才送出待提交項目。未登入開始的挑戰使用本機訪客紀錄，不會因事後登入而自動補傳。同一裝置上的地圖位置、關卡解鎖、免費挑戰餘額、訪客紀錄及設定為共用。切換帳號不會重置這些資料。</p>
+<p>若提交失敗或暫時離線，遊戲可在 Keychain 保留待提交項目識別碼、玩家識別碼、排行榜識別碼及編碼後的成績。遊戲會合併同一玩家同一排行榜的待傳成績，並在登入身分相符且排行榜仍有效時重試。Apple 的登入、網路服務、成績保存及顯示另受 Apple 政策規範：</p>
+<p><a href="https://www.apple.com/legal/privacy/data/en/game-center/">Apple Game Center Privacy</a></p>
+<h2>四、遊戲驗證及音效同步</h2>
+<p>遊戲在記憶體暫時處理發射與命中時間、角度、速度等事件，供本機重播比對及防作弊驗證。這些驗證可降低濫用風險。完整操作紀錄不隨成績上傳。系統開機經過時間只用於計算啟動動畫與音效同步的時間差，不用於識別裝置、追蹤或對外傳輸。</p>
+<h2>五、資料保存及刪除</h2>
+<p>設定與進度會持續保留至被更新或移除，目前沒有固定到期日。記憶體內的驗證事件隨相關遊戲狀態釋放。成功提交並完成本機更新後會移除對應待傳項目。未成功提交、已登出帳號及舊排行榜的資料可能長期保留，目前沒有自動到期機制。刪除 App 後部分 Keychain 資料可能保留，重新安裝時可能再次讀取。登出 Game Center 或恢復音量及震動預設值不會刪除進度或 Apple 排行榜成績。</p>
+<p>您可來信查詢資料處理方式或提出更正、刪除請求。目前遊戲內沒有一鍵清除所有本機資料的功能，我們也無法從遠端直接讀取或刪除只存放在您裝置上的資料。我們會說明可行處理方式及限制。Apple 帳號及 Game Center 雲端資料由 Apple 管理，相關請求可向 Apple 提出。本機清除不會自動刪除雲端成績。</p>
+<h2>六、客服及政策更新</h2>
+<p>請寄信至 <a href="mailto:colorzone.support@gmail.com">colorzone.support@gmail.com</a>。若您主動聯絡，我們會使用您的電子郵件地址及所提供的內容回覆及處理請求。請勿提供密碼或驗證碼。客服往來僅於處理請求及履行適用法律義務所需期間保留。若資料處理方式變更，我們會更新本政策及頁首日期。</p>
+<h2>七、官方網站與第三方服務</h2>
+<p>本站未加入分析或追蹤程式。瀏覽官網時，GitHub Pages 代管服務可能處理 IP 位址、瀏覽器資訊及網站請求等連線資料，以提供網站服務。客服郵件由 Gmail 處理。這些服務另受各自的隱私權政策規範。</p>
+<p><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a> · <a href="https://policies.google.com/privacy">Google Privacy Policy</a></p>
+</section></main><footer>© 2026 COLOR ZONE · <a href="mailto:colorzone.support@gmail.com">colorzone.support@gmail.com</a></footer></body></html>
